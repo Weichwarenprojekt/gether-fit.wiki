@@ -1,0 +1,21 @@
+# Git-Workflow
+The main branch only holds working versions of the project. When implementing a new feature or fixing a bug you start with a branch based on the main branch.
+
+The name of the branch should match the following pattern:
+```
+<type>/<issue-name-in-kebab-case>
+```
+* **types**: feature or bug
+* **name**: a short version of the name of the feature/bug that you are working on
+
+# Commit Style
+
+```
+<type>(<scope>): <message>
+
+<body>
+```
+* **types**: feat, fix, style, refactor, ... (the types are documented [here](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#type))
+* **scope**: e.g. app or server (just the package you are working on) or "*" for general changes
+* **message**: a short description of the changes
+* **body**: an optional longer description on complexer commits
