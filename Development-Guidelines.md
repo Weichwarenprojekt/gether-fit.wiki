@@ -22,6 +22,6 @@ The name of the branch should match the following pattern:
 <body>
 ```
 * **type**: feat, fix, style, refactor, ... (the types are documented [here](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#type))
-* **scope**: e.g. app or server (just the package you are working on) or "*" for general changes
+* **scope**: e.g. android-app, ios-app or server (just the package you are working on) or "*" for general changes
 * **message**: a short description of the changes
 * **body**: an optional longer description on complexer commits
