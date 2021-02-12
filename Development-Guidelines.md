@@ -1,3 +1,9 @@
+# General
+This is a mono repository containing applications written in three different languages. Nevertheless, some general coding guidelines apply:
+* The code should be documented sufficiently
+* Warnings of the IDEs (JetBrains Products or XCode) have to be resolved (if possible)
+* Every piece of code should match the result of the auto-formatting patterns
+
 # Git-Workflow
 The main branch only holds working versions of the project. When implementing a new feature or fixing a bug you start with a branch based on the main branch.
 
